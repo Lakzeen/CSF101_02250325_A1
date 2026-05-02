@@ -1,0 +1,33 @@
+STUDENT RECORDS
+========================================
+
+ID: 02250325
+Name: lakzeen lhakee dorji
+Age: 19
+Marks: 93.0
+Grade: A
+---
+ID: 02250336
+Name: sonam choki
+Age: 20
+Marks: 95.0
+Grade: A
+---
+ID: 02250324
+Name: kezang choden
+Age: 21
+Marks: 58.0
+Grade: F
+---
+ID: 02250335
+Name: sangay choden
+Age: 20
+Marks: 32.0
+Grade: F
+---
+
+STATISTICS
+Total: 4
+Highest: 95.0
+Lowest: 32.0
+Average: 69.50
